@@ -1,0 +1,27 @@
+{
+  "name": "zalo-bot-service",
+  "version": "1.0.0",
+  "description": "Bridge Zalo cá nhân (zca-js) cho vPlatform: mỗi người dùng một phiên đăng nhập QR riêng",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "nodemon --watch src --exec \"node --env-file=.env\" src/server.js",
+    "test": "node --test tests/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "zca-js": "^2.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "private": true
+}
